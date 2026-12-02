@@ -30,7 +30,6 @@ This project analyzes flight, route, and customer ticketing data to:
 - Automated procedures for long-haul routes (> 2,000 miles)
 -----
  ## Project Structure
- ERD document
+ ERD document/README.md
  /All SQL scripts (schema → analytics)
- /README.md
  /Dataset
