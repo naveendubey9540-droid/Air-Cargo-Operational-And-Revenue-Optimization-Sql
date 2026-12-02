@@ -28,5 +28,9 @@ This project analyzes flight, route, and customer ticketing data to:
 - 18 advanced analytical queries executed
 - Query performance improved via indexing and execution plan analysis
 - Automated procedures for long-haul routes (> 2,000 miles)
-
-
+-----
+ ## Project Structure
+ data/Sample datasets
+ sql/All SQL scripts (schema → analytics)
+ docs/ERD and supporting documents
+ README.md
